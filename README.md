@@ -4,11 +4,17 @@
 
 The website for Wijdan AI, a human-centred AI research lab and venture studio based in DIFC, Dubai.
 
-![Home](images/screenshot-1.png)
+![Home page](images/home.png)
 
 <p>
-  <img src="images/screenshot-2.png" width="70%" alt="Section">
-  <img src="images/mobile.png" width="25%" alt="Mobile">
+  <img src="images/kinetic.png" width="49%" alt="Kinetic AI product section">
+  <img src="images/agent-flow.png" width="49%" alt="Agent Flow CRM product section">
+</p>
+
+<p align="center">
+  <img src="images/mobile-1.png" width="30%" alt="Mobile home">
+  <img src="images/mobile-2.png" width="30%" alt="Mobile intro">
+  <img src="images/mobile-3.png" width="30%" alt="Mobile engine section">
 </p>
 
 ## Features
