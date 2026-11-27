@@ -1,4 +1,4 @@
-# ✨ Wijdan AI: Company Website
+# Wijdan AI: Company Website
 
 **Live:** https://wijdanai.com
 
@@ -23,4 +23,4 @@ The website for Wijdan AI, a human-centred AI research lab and venture studio ba
 ## Tech stack (current site)
 React 18 · React Router 7 · Vite · Tailwind CSS 4 · Framer Motion · Playwright
 
-> 🔒 **Source code is private** (client/team project). This page shows what was built and the result. Happy to walk through the code and architecture in an interview.
+> **Source code is private** (client/team project). This page shows what was built and the result. Happy to walk through the code and architecture in an interview.
